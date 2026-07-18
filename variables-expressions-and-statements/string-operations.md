@@ -1,0 +1,27 @@
+## String operations
+
+The `+` operator works with strings, but it is not addition
+in the mathematical sense. Instead it performs
+_concatenation_, which means joining the strings by
+linking them end to end. For example:
+
+```python
+>>> first = 10
+>>> second = 15
+>>> print(first+second)
+25
+>>> first = '100'
+>>> second = '150'
+>>> print(first + second)
+100150
+```
+
+The `*` operator also works with strings by multiplying the content
+of a string by an integer. For example:
+
+```python
+>>> first = 'Test '
+>>> second = 3
+>>> print(first * second)
+Test Test Test
+```

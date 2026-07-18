@@ -1,0 +1,462 @@
+path: py4e
+title: Python for Everybody
+description: A hands-on introduction to programming and data handling with Python—covering variables, functions, loops, data structures, files, regular expressions, web scraping, APIs, databases, and data visualization—for absolute beginners.
+author: Charles R. Severance
+license: CC BY-NC-SA
+files:
+  - name: readme.md
+    title: README
+    hidden: true
+  - name: why-should-you-learn-to-write-programs
+    title: Why Should You Learn to Write Programs
+    files:
+      - name: introduction.md
+        title: Introduction
+      - name: creativity-and-motivation.md
+        title: Creativity and Motivation
+      - name: computer-hardware-architecture.md
+        title: Computer Hardware Architecture
+      - name: understanding-programming.md
+        title: Understanding Programming
+      - name: words-and-sentences.md
+        title: Words and Sentences
+      - name: conversing-with-python.md
+        title: Conversing with Python
+      - name: terminology-interpreter-and-compiler.md
+        title: Terminology Interpreter and Compiler
+      - name: writing-a-program.md
+        title: Writing a Program
+      - name: what-is-a-program.md
+        title: What Is a Program
+      - name: the-building-blocks-of-programs.md
+        title: The Building Blocks of Programs
+      - name: what-could-possibly-go-wrong.md
+        title: What Could Possibly Go Wrong
+      - name: debugging.md
+        title: Debugging
+      - name: the-learning-journey.md
+        title: The Learning Journey
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: variables-expressions-and-statements
+    title: Variables Expressions and Statements
+    files:
+      - name: values-and-types.md
+        title: Values and Types
+      - name: variables.md
+        title: Variables
+      - name: variable-names-and-keywords.md
+        title: Variable Names and Keywords
+      - name: statements.md
+        title: Statements
+      - name: operators-and-operands.md
+        title: Operators and Operands
+      - name: expressions.md
+        title: Expressions
+      - name: order-of-operations.md
+        title: Order of Operations
+      - name: modulus-operator.md
+        title: Modulus Operator
+      - name: string-operations.md
+        title: String Operations
+      - name: asking-the-user-for-input.md
+        title: Asking the User for Input
+      - name: comments.md
+        title: Comments
+      - name: choosing-mnemonic-variable-names.md
+        title: Choosing Mnemonic Variable Names
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: conditional-execution
+    title: Conditional Execution
+    files:
+      - name: boolean-expressions.md
+        title: Boolean Expressions
+      - name: logical-operators.md
+        title: Logical Operators
+      - name: conditional-execution.md
+        title: Conditional Execution
+      - name: alternative-execution.md
+        title: Alternative Execution
+      - name: chained-conditionals.md
+        title: Chained Conditionals
+      - name: nested-conditionals.md
+        title: Nested Conditionals
+      - name: catching-exceptions-using-try-and-except.md
+        title: Catching Exceptions Using Try and Except
+      - name: short-circuit-evaluation-of-logical-expressions.md
+        title: Short Circuit Evaluation of Logical Expressions
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: functions
+    title: Functions
+    files:
+      - name: function-calls.md
+        title: Function Calls
+      - name: built-in-functions.md
+        title: Built in Functions
+      - name: type-conversion-functions.md
+        title: Type Conversion Functions
+      - name: math-functions.md
+        title: Math Functions
+      - name: random-numbers.md
+        title: Random Numbers
+      - name: adding-new-functions.md
+        title: Adding New Functions
+      - name: definitions-and-uses.md
+        title: Definitions and Uses
+      - name: flow-of-execution.md
+        title: Flow of Execution
+      - name: parameters-and-arguments.md
+        title: Parameters and Arguments
+      - name: fruitful-functions-and-void-functions.md
+        title: Fruitful Functions and Void Functions
+      - name: why-functions.md
+        title: Why Functions
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: iteration
+    title: Iteration
+    files:
+      - name: updating-variables.md
+        title: Updating Variables
+      - name: the-while-statement.md
+        title: The While Statement
+      - name: infinite-loops.md
+        title: Infinite Loops
+      - name: finishing-iterations-with-continue.md
+        title: Finishing Iterations with Continue
+      - name: definite-loops-using-for.md
+        title: Definite Loops Using For
+      - name: loop-patterns.md
+        title: Loop Patterns
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: strings
+    title: Strings
+    files:
+      - name: a-string-is-a-sequence.md
+        title: A String Is a Sequence
+      - name: getting-the-length-of-a-string-using-len.md
+        title: Getting the Length of a String Using Len
+      - name: traversal-through-a-string-with-a-loop.md
+        title: Traversal Through a String with a Loop
+      - name: string-slices.md
+        title: String Slices
+      - name: strings-are-immutable.md
+        title: Strings Are Immutable
+      - name: looping-and-counting.md
+        title: Looping and Counting
+      - name: the-in-operator.md
+        title: The in Operator
+      - name: string-comparison.md
+        title: String Comparison
+      - name: string-methods.md
+        title: String Methods
+      - name: parsing-strings.md
+        title: Parsing Strings
+      - name: formatted-string-literals.md
+        title: Formatted String Literals
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: files
+    title: Files
+    files:
+      - name: persistence.md
+        title: Persistence
+      - name: opening-files.md
+        title: Opening Files
+      - name: text-files-and-lines.md
+        title: Text Files and Lines
+      - name: reading-files.md
+        title: Reading Files
+      - name: searching-through-a-file.md
+        title: Searching Through a File
+      - name: letting-the-user-choose-the-file-name.md
+        title: Letting the User Choose the File Name
+      - name: using-try-except-and-open.md
+        title: Using Try Except and Open
+      - name: writing-files.md
+        title: Writing Files
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: lists
+    title: Lists
+    files:
+      - name: a-list-is-a-sequence.md
+        title: A List Is a Sequence
+      - name: lists-are-mutable.md
+        title: Lists Are Mutable
+      - name: traversing-a-list.md
+        title: Traversing a List
+      - name: list-operations.md
+        title: List Operations
+      - name: list-slices.md
+        title: List Slices
+      - name: list-methods.md
+        title: List Methods
+      - name: deleting-elements.md
+        title: Deleting Elements
+      - name: lists-and-functions.md
+        title: Lists and Functions
+      - name: lists-and-strings.md
+        title: Lists and Strings
+      - name: parsing-lines.md
+        title: Parsing Lines
+      - name: objects-and-values.md
+        title: Objects and Values
+      - name: aliasing.md
+        title: Aliasing
+      - name: list-arguments.md
+        title: List Arguments
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: dictionaries
+    title: Dictionaries
+    files:
+      - name: introduction.md
+        title: Introduction
+      - name: dictionary-as-a-set-of-counters.md
+        title: Dictionary as a Set of Counters
+      - name: dictionaries-and-files.md
+        title: Dictionaries and Files
+      - name: looping-and-dictionaries.md
+        title: Looping and Dictionaries
+      - name: advanced-text-parsing.md
+        title: Advanced Text Parsing
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: tuples
+    title: Tuples
+    files:
+      - name: tuples-are-immutable.md
+        title: Tuples Are Immutable
+      - name: comparing-tuples.md
+        title: Comparing Tuples
+      - name: tuple-assignment.md
+        title: Tuple Assignment
+      - name: dictionaries-and-tuples.md
+        title: Dictionaries and Tuples
+      - name: multiple-assignment-with-dictionaries.md
+        title: Multiple Assignment with Dictionaries
+      - name: the-most-common-words.md
+        title: The Most Common Words
+      - name: using-tuples-as-keys-in-dictionaries.md
+        title: Using Tuples as Keys in Dictionaries
+      - name: sequences-strings-lists-and-tuples-oh-my.md
+        title: Sequences Strings Lists and Tuples Oh My
+      - name: list-comprehension.md
+        title: List Comprehension
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: regular-expressions
+    title: Regular Expressions
+    files:
+      - name: introduction.md
+        title: Introduction
+      - name: character-matching-in-regular-expressions.md
+        title: Character Matching in Regular Expressions
+      - name: extracting-data-using-regular-expressions.md
+        title: Extracting Data Using Regular Expressions
+      - name: combining-searching-and-extracting.md
+        title: Combining Searching and Extracting
+      - name: escape-character.md
+        title: Escape Character
+      - name: summary.md
+        title: Summary
+      - name: bonus-section-for-unix-linux-users.md
+        title: Bonus Section for Unix Linux Users
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: networked-programs
+    title: Networked Programs
+    files:
+      - name: introduction.md
+        title: Introduction
+      - name: hypertext-transfer-protocol-http.md
+        title: Hypertext Transfer Protocol HTTP
+      - name: the-world-s-simplest-web-browser.md
+        title: The World s Simplest Web Browser
+      - name: retrieving-an-image-over-http.md
+        title: Retrieving an Image Over HTTP
+      - name: retrieving-web-pages-with-urllib.md
+        title: Retrieving Web Pages with Urllib
+      - name: reading-binary-files-using-urllib.md
+        title: Reading Binary Files Using Urllib
+      - name: parsing-html-and-scraping-the-web.md
+        title: Parsing HTML and Scraping the Web
+      - name: parsing-html-using-regular-expressions.md
+        title: Parsing HTML Using Regular Expressions
+      - name: parsing-html-using-beautifulsoup.md
+        title: Parsing HTML Using Beautifulsoup
+      - name: bonus-section-for-unix-linux-users.md
+        title: Bonus Section for Unix Linux Users
+      - name: glossary.md
+        title: Glossary
+      - name: exercises.md
+        title: Exercises
+  - name: using-web-services
+    title: Using Web Services
+    files:
+      - name: introduction.md
+        title: Introduction
+      - name: extensible-markup-language-xml.md
+        title: Extensible Markup Language XML
+      - name: parsing-xml.md
+        title: Parsing XML
+      - name: looping-through-nodes.md
+        title: Looping Through Nodes
+      - name: javascript-object-notation-json.md
+        title: Javascript Object Notation JSON
+      - name: parsing-json.md
+        title: Parsing JSON
+      - name: application-programming-interfaces.md
+        title: Application Programming Interfaces
+      - name: security-and-api-usage.md
+        title: Security and Api Usage
+      - name: glossary.md
+        title: Glossary
+  - name: object-oriented-programming
+    title: Object Oriented Programming
+    files:
+      - name: managing-larger-programs.md
+        title: Managing Larger Programs
+      - name: getting-started.md
+        title: Getting Started
+      - name: using-objects.md
+        title: Using Objects
+      - name: starting-with-programs.md
+        title: Starting with Programs
+      - name: subdividing-a-problem.md
+        title: Subdividing a Problem
+      - name: our-first-python-object.md
+        title: Our First Python Object
+      - name: classes-as-types.md
+        title: Classes as Types
+      - name: object-lifecycle.md
+        title: Object Lifecycle
+      - name: multiple-instances.md
+        title: Multiple Instances
+      - name: inheritance.md
+        title: Inheritance
+      - name: summary.md
+        title: Summary
+      - name: glossary.md
+        title: Glossary
+  - name: using-databases-and-sql
+    title: Using Databases and SQL
+    files:
+      - name: what-is-a-database.md
+        title: What Is a Database
+      - name: database-concepts.md
+        title: Database Concepts
+      - name: database-browser-for-sqlite.md
+        title: Database Browser for Sqlite
+      - name: creating-a-database-table.md
+        title: Creating a Database Table
+      - name: structured-query-language-summary.md
+        title: Structured Query Language Summary
+      - name: multiple-tables-and-basic-data-modeling.md
+        title: Multiple Tables and Basic Data Modeling
+      - name: data-model-diagrams.md
+        title: Data Model Diagrams
+      - name: automatically-creating-primary-keys.md
+        title: Automatically Creating Primary Keys
+      - name: logical-keys-for-fast-lookup.md
+        title: Logical Keys for Fast Lookup
+      - name: adding-constraints-to-the-database.md
+        title: Adding Constraints to the Database
+      - name: sample-multi-table-application.md
+        title: Sample Multi Table Application
+      - name: many-to-many-relationships-in-databases.md
+        title: Many to Many Relationships in Databases
+      - name: modeling-data-at-the-many-to-many-connection.md
+        title: Modeling Data at the Many to Many Connection
+      - name: summary.md
+        title: Summary
+      - name: debugging.md
+        title: Debugging
+      - name: glossary.md
+        title: Glossary
+  - name: visualizing-data
+    title: Visualizing Data
+    files:
+      - name: introduction.md
+        title: Introduction
+      - name: building-a-openstreetmap-from-geocoded-data.md
+        title: Building a OpenStreetMap From Geocoded Data
+      - name: visualizing-networks-and-interconnections.md
+        title: Visualizing Networks and Interconnections
+      - name: visualizing-mail-data.md
+        title: Visualizing Mail Data
+  - name: credits-and-sources.md
+    title: Credits and Sources
+  - name: appendix
+    title: Appendix
+    files:
+      - name: mbox-short.md
+        title: mbox short
+      - name: mbox.md
+        title: mbox
+      - name: romeo.md
+        title: romeo
+      - name: romeo-full.md
+        title: romeo full
+      - name: words.md
+        title: words
+      - name: clown.md
+        title: clown
+      - name: clown.txt
+        title: clown.txt
+      - name: mbox-short.txt
+        title: mbox short.txt
+      - name: mbox.txt
+        title: mbox.txt
+      - name: romeo-full.txt
+        title: romeo full.txt
+      - name: romeo.txt
+        title: romeo.txt
+      - name: words.txt
+        title: words.txt

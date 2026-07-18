@@ -1,0 +1,53 @@
+## Objects and values
+
+If we execute these assignment statements:
+
+```python
+a = 'banana'
+b = 'banana'
+```
+
+we know that `a` and `b` both refer to a string,
+but we don't know whether they refer to the _same_ string. There are two
+possible states:
+
+![Variables and Objects](height=0.5in@./images/list1)
+
+In one case, `a` and `b` refer to two different
+objects that have the same value. In the second case, they refer to the
+same object.
+
+To check whether two variables refer to the same object, you can use the
+`is` operator.
+
+```python
+>>> a = 'banana'
+>>> b = 'banana'
+>>> a is b
+True
+```
+
+In this example, Python only created one string object, and both
+`a` and `b` refer to it.
+
+But when you create two lists, you get two objects:
+
+```python
+>>> a = [1, 2, 3]
+>>> b = [1, 2, 3]
+>>> a is b
+False
+```
+
+In this case we would say that the two lists are
+_equivalent_, because they have the same elements, but
+not _identical_, because they are not the same object. If
+two objects are identical, they are also equivalent, but if they are
+equivalent, they are not necessarily identical.
+
+Until now, we have been using "object" and "value" interchangeably, but
+it is more precise to say that an object has a value. If you execute
+`a = [1,2,3]`, `a` refers to a list object whose
+value is a particular sequence of elements. If another list has the same
+elements, we would say it has the same value.
+
