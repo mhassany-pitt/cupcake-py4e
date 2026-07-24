@@ -1,61 +1,71 @@
 # Journey Structure and Inheritance in Cupcake
 
-Each learning journey in Cupcake is defined by a directory in `cupcake-journeys/` and configured via a `meta.yaml` file.
+Each learning journey in Cupcake is defined by a Git repository whose root contains a `meta.yaml` file. That file declares journey identity metadata and the hierarchical table of contents (TOC).
 
 ## Structure of `meta.yaml`
 
-The `meta.yaml` file at the root of a journey defines the path, name, and hierarchical table of contents (TOC) of the journey.
+### Top-level fields
+- `path`: (String, required) Lowercase journey slug (e.g. `py4e`). Must match `^[a-z0-9][a-z0-9-]{0,63}$`.
+- `title`: (String, required) Display name of the journey (max 160 characters).
+- `description`: (String, required) Short summary of the journey (max 1000 characters).
+- `author`: (String, required) Author or attribution credit (max 160 characters).
+- `license`: (String, optional) License identifier for the materials (e.g. `CC BY-NC-SA`).
+- `extends`: (String, optional) GitHub HTTPS repository URL of the parent journey to inherit from. May include `/tree/<branch>`.
+- `files`: (Array, required) Hierarchical list of chapters and lessons.
 
-### Fields:
-- `path`: (String) The unique identifier/slug for the journey (e.g. `py4e`).
-- `extends`: (String, Optional) The parent journey ID from which this journey inherits its structure and files.
-- `logEndpoint`: (String, Optional) Custom URL endpoint to send telemetry and event logs to.
-- `files`: (Array) The hierarchical list of chapters and lessons.
-  - `name`: The physical filename or directory name on disk.
-  - `title`: The display title in the UI Table of Contents.
-  - `files`: (Array, Optional) Sub-files/lessons if the item is a chapter directory.
-  - `order`: (Number, Optional) Explicit order override.
-  - `exclude`: (Boolean, Optional) Set to `true` to exclude a file inherited from the parent journey.
-  - `hidden`: (Boolean, Optional) Set to `true` to hide the file from the TOC list.
+### File / chapter entry fields
+- `name`: The physical filename or directory name on disk.
+- `title`: The display title in the UI Table of Contents (derived from `name` if omitted).
+- `files`: (Array, optional) Sub-files/lessons when the item is a chapter directory.
+- `order`: (Number, optional) Explicit order override when merging with a parent.
+- `exclude`: (Boolean, optional) Set to `true` to exclude a file inherited from the parent journey.
+- `hidden`: (Boolean, optional) Set to `true` to hide the file from the TOC list.
+
+> Note: Runtime settings such as `logEndpoint` and `plugins` are managed by the instructor in Cupcake, not declared in `meta.yaml`.
 
 ---
 
 ## How Inheritance Works
 
-Journeys can extend other journeys using the `extends` key.
+Journeys can extend other journeys using the `extends` key with a GitHub repository URL.
 
-1. **Path Resolution**: When a lesson or asset is requested, the system starts checking the leaf journey. If the file is not found, it traverses up the inheritance chain (via `extends`) until it finds the file in a parent journey.
-2. **Metadata Merging**: The configuration defined in `meta.yaml` is merged recursively from parent to child:
-   - Child properties override parent properties.
-   - Child journey files can override parent journey files.
-   - If a child journey configures a file with `exclude: true`, that file is excluded from the merged tree.
+1. **Path Resolution**: When a lesson or asset is requested, the system starts in the leaf journey. If the file is not found, it walks up the pulled inheritance chain (via `extends`) until it finds the file in a parent journey.
+2. **Metadata Merging**: Parent and child `meta.yaml` configs are merged recursively:
+   - Child identity fields (`path`, `title`, `description`, `author`) always win.
+   - Child journey files can override parent journey files of the same `name`.
+   - If a child configures a file with `exclude: true`, that file is removed from the merged tree.
    - Files can be explicitly reordered using the `order` attribute.
 
 ---
 
 ## Examples
 
-### Parent Journey (`py4e/meta.yaml`)
+### Parent Journey (`meta.yaml`)
 ```yaml
 path: py4e
-logEndpoint: http://localhost:3000/api/log
+title: Python for Everybody
+description: A hands-on introduction to programming and data handling with Python.
+author: Charles R. Severance
+license: CC BY-NC-SA
 files:
-  - name: introduction
-    title: Introduction
+  - name: why-should-you-learn-to-write-programs
+    title: Why Should You Learn to Write Programs
     files:
-      - name: welcome.md
-        title: Welcome to the Course
+      - name: introduction.md
+        title: Introduction
       - name: setup.md
         title: Setup Guide
 ```
 
-### Child Journey Extending Parent (`py4e-custom/meta.yaml`)
+### Child Journey Extending Parent
 ```yaml
 path: py4e-custom
-extends: py4e
-logEndpoint: http://custom-telemetry.org/logs
+title: Python for Everybody (Custom)
+description: A customized fork of Python for Everybody for our course.
+author: Course Staff
+extends: https://github.com/org/cupcake-py4e
 files:
-  - name: introduction
+  - name: why-should-you-learn-to-write-programs
     files:
       # Exclude parent's setup guide
       - name: setup.md
@@ -65,9 +75,9 @@ files:
         title: Custom Lab Instructions
         order: 2
 ```
-In this example:
-- Telemetry logs are routed to `http://custom-telemetry.org/logs`.
-- The `setup.md` lesson from the parent is hidden/excluded.
-- A new file `custom-instructions.md` is added to the introduction chapter at order `2`.
-- Any requests to `welcome.md` fallback automatically to resolving the file from the parent `py4e` directory.
 
+In this example:
+- The child journey inherits content from `https://github.com/org/cupcake-py4e`.
+- The `setup.md` lesson from the parent is excluded.
+- A new file `custom-instructions.md` is added to the chapter at order `2`.
+- Requests for other parent lessons (for example `introduction.md`) resolve automatically from the parent repository.
