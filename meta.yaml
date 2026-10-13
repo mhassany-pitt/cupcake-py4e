@@ -3,6 +3,7 @@ title: Python for Everybody
 description: A hands-on introduction to programming and data handling with Python—covering variables, functions, loops, data structures, files, regular expressions, web scraping, APIs, databases, and data visualization—for absolute beginners.
 author: Charles R. Severance
 license: CC BY-NC-SA
+consent: consent.md
 files:
   - name: readme.md
     title: README
